@@ -1,0 +1,11 @@
+.venv
+__pycache__
+*.pyc
+.git
+.env
+data/*.db
+data/audit_log.jsonl
+tests
+evaluation
+docs
+frontend
